@@ -13,7 +13,9 @@
 
 ## 🌟 Project Overview
 
-MedCore HMS is a full-stack Hospital Management System developed using Java Spring Boot, React.js, and MySQL. It provides a centralized platform for managing hospital operations, patient records, medical staff, appointments, billing, prescriptions, inventory, and analytics.
+MedCore HMS is a full-stack Hospital Management System developed using Java Spring Boot, React.js, and MySQL.
+
+It provides a centralized platform for managing hospital operations, patient records, medical staff, appointments, billing, prescriptions, inventory, and analytics.
 
 ## ✨ Key Features
 
@@ -35,7 +37,7 @@ MedCore HMS is a full-stack Hospital Management System developed using Java Spri
 
 ## 🛠️ Technology Stack
 
-**Backend:** Java 21, Spring Boot, Spring Security, Spring Data JPA, Hibernate, JWT, Maven.
+**Backend:** Java 21, Spring Boot 3.5.4, Spring Security, Spring Data JPA, Hibernate, JWT, Maven.
 
 **Frontend:** React.js, Vite, JavaScript, HTML5, CSS3, Bootstrap, Axios, React Router DOM, Recharts, jsPDF.
 
@@ -49,7 +51,7 @@ MedCore HMS is a full-stack Hospital Management System developed using Java Spri
 Users
   |
   v
-React.js Frontend
+React.js Frontend (Vite)
   |
   | REST API Requests
   v
@@ -60,6 +62,37 @@ Spring Boot Backend
 MySQL Database
 ```
 
+## 📁 Project Structure
+
+```text
+MedCore-HMS/
+│
+├── Backend/
+│   ├── src/
+│   │   └── main/
+│   ├── .mvn/
+│   ├── pom.xml
+│   ├── mvnw
+│   ├── mvnw.cmd
+│   └── application.properties.example
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── services/
+│   ├── context/
+│   ├── hooks/
+│   ├── layouts/
+│   └── utils/
+│
+├── public/
+├── package.json
+├── vite.config.js
+├── index.html
+├── .gitignore
+└── README.md
+```
+
 ## ⚙️ Local Setup
 
 ### Prerequisites
@@ -67,44 +100,59 @@ MySQL Database
 - JDK 21
 - Node.js and npm
 - MySQL
-- Maven
 - Git
 
-### Clone Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/SUBHAM149/MedCore-HMS.git
 cd MedCore-HMS
 ```
 
-### Backend Setup
+### 2. Database Setup
 
-Create the database:
+Create the MySQL database:
 
 ```sql
 CREATE DATABASE medcore_hms_db;
 ```
 
-Configure your MySQL connection and JWT secret in the backend configuration.
+### 3. Backend Setup
 
-Run the backend:
+Navigate to the backend directory:
 
 ```bash
-mvn clean install
-mvn spring-boot:run
+cd Backend
 ```
 
-Backend: `http://localhost:8080`
+Create your local `application.properties` using `application.properties.example` as a template.
 
-### Frontend Setup
+Configure your MySQL username, password, and a strong JWT secret using environment variables or local configuration. Never commit actual credentials.
 
-Navigate to the frontend directory:
+Build and run the backend:
+
+```bash
+./mvnw clean install
+./mvnw spring-boot:run
+```
+
+On Windows Command Prompt, use `mvnw.cmd` instead of `./mvnw`.
+
+Backend URL:
+
+`http://localhost:8080`
+
+### 4. Frontend Setup
+
+Open a new terminal in the repository root (`MedCore-HMS`).
+
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-Create a local `.env` file:
+Create a local `.env` file in the repository root:
 
 ```env
 VITE_API_BASE_URL=http://localhost:8080/api
@@ -116,7 +164,9 @@ Start the frontend:
 npm run dev
 ```
 
-Frontend: `http://localhost:5173`
+Frontend URL:
+
+`http://localhost:5173`
 
 ## 🔐 Security
 
@@ -126,6 +176,7 @@ Frontend: `http://localhost:5173`
 - Protected frontend routes
 - Role-based access control
 - Authenticated API communication
+- Sensitive configuration excluded from Git
 
 ## 🗄️ Database
 
@@ -133,7 +184,11 @@ MySQL manages hospital users, roles, patients, doctors, nurses, receptionists, a
 
 ## 📖 API Documentation
 
-The backend uses Swagger / OpenAPI for REST API documentation. Open the configured Swagger UI endpoint after starting the backend.
+The backend uses Swagger / OpenAPI for REST API documentation.
+
+After starting the backend, access the configured Swagger UI endpoint:
+
+`http://localhost:8080/swagger-ui.html`
 
 ## 🎨 User Interface
 
@@ -146,7 +201,9 @@ The backend uses Swagger / OpenAPI for REST API documentation. Open the configur
 
 ## 🧪 Testing
 
-Core frontend and backend workflows have been tested locally. Automated testing and code coverage reporting can be extended using JUnit 5 and JaCoCo.
+Core frontend and backend workflows have been tested locally.
+
+Automated testing and code coverage reporting can be extended using JUnit 5 and JaCoCo.
 
 ## 🚀 Future Enhancements
 
