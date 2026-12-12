@@ -28,3 +28,21 @@ dist-ssr
 !.env.example
 node_modules/
 dist/
+
+
+# Backend secrets
+Backend/src/main/resources/application.properties
+Backend/.env
+Backend/.env.*
+
+# Backend generated files
+Backend/target/
+Backend/*.log
+
+# Eclipse generated files
+Backend/.classpath
+Backend/.project
+Backend/.settings/
+
+# Java generated files
+*.class
