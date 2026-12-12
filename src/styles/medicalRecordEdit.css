@@ -1,0 +1,369 @@
+
+.medical-record-edit-page {
+  min-height: 100vh;
+  padding: 35px 20px;
+  color: #eaf3ff;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(22, 134, 255, 0.16), transparent 30%),
+    radial-gradient(circle at 90% 85%, rgba(0, 185, 212, 0.12), transparent 30%),
+    linear-gradient(135deg, #07172c, #102b4b 55%, #081a30);
+}
+
+.medical-record-edit-container {
+  width: 100%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.medical-record-edit-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.medical-record-edit-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  color: #63dfff;
+  background: rgba(0, 185, 212, 0.12);
+  border: 1px solid rgba(0, 185, 212, 0.3);
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.medical-record-edit-header h1 {
+  margin: 15px 0 8px;
+  color: #ffffff;
+  font-size: clamp(26px, 4vw, 36px);
+  font-weight: 800;
+}
+
+.medical-record-edit-header p {
+  margin: 0;
+  color: #b8d2ed;
+  font-size: 15px;
+}
+
+.medical-record-edit-back,
+.medical-record-edit-cancel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 18px;
+  color: #dcecff;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(145, 190, 235, 0.2);
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.medical-record-edit-back:hover,
+.medical-record-edit-cancel:hover {
+  color: #ffffff;
+  background: rgba(22, 134, 255, 0.2);
+  border-color: #1686ff;
+  transform: translateY(-3px);
+}
+
+.medical-record-edit-card {
+  overflow: hidden;
+  background: rgba(15, 42, 72, 0.82);
+  border: 1px solid rgba(112, 176, 235, 0.2);
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(15px);
+  animation: medicalEditOpen 0.6s ease both;
+}
+
+.medical-record-edit-card-header {
+  padding: 24px 28px;
+  background: linear-gradient(
+    120deg,
+    rgba(22, 134, 255, 0.2),
+    rgba(0, 185, 212, 0.12)
+  );
+  border-bottom: 1px solid rgba(145, 190, 235, 0.15);
+}
+
+.medical-record-edit-card-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  color: #65dfff;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.medical-record-edit-card-body {
+  padding: 28px;
+}
+
+.medical-record-edit-section {
+  margin-bottom: 30px;
+}
+
+.medical-record-edit-section:last-child {
+  margin-bottom: 0;
+}
+
+.medical-record-edit-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  color: #65dfff;
+  font-size: 18px;
+  font-weight: 800;
+  border-bottom: 1px solid rgba(145, 190, 235, 0.15);
+}
+
+.medical-record-edit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.medical-record-edit-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.medical-record-edit-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.medical-record-edit-group label {
+  color: #dcecff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.medical-record-edit-group input,
+.medical-record-edit-group select,
+.medical-record-edit-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  color: #f0f7ff;
+  background: rgba(4, 19, 37, 0.75);
+  border: 1px solid rgba(139, 184, 226, 0.25);
+  border-radius: 11px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.medical-record-edit-group input,
+.medical-record-edit-group select {
+  min-height: 48px;
+}
+
+.medical-record-edit-group textarea {
+  min-height: 105px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.medical-record-edit-group input:focus,
+.medical-record-edit-group select:focus,
+.medical-record-edit-group textarea:focus {
+  border-color: #1686ff;
+  box-shadow: 0 0 0 3px rgba(22, 134, 255, 0.15);
+  background: rgba(8, 31, 57, 0.95);
+}
+
+.medical-record-edit-group input::placeholder,
+.medical-record-edit-group textarea::placeholder {
+  color: #7898b9;
+}
+
+.medical-record-edit-group select option {
+  color: #ffffff;
+  background: #102b4b;
+}
+
+.medical-record-edit-group input[type="date"] {
+  color-scheme: dark;
+}
+
+.medical-record-edit-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-top: 25px;
+  margin-top: 25px;
+  border-top: 1px solid rgba(145, 190, 235, 0.15);
+}
+
+.medical-record-edit-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 220px;
+  padding: 14px 22px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #0878ed, #00aeca);
+  border: none;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(0, 125, 255, 0.25);
+  transition: 0.3s ease;
+}
+
+.medical-record-edit-submit:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 174, 202, 0.3);
+}
+
+.medical-record-edit-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.medical-record-edit-alert {
+  padding: 15px 18px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  animation: medicalEditOpen 0.35s ease both;
+}
+
+.medical-record-edit-alert.error {
+  color: #ffb6b6;
+  background: rgba(220, 53, 69, 0.13);
+  border: 1px solid rgba(255, 90, 100, 0.35);
+}
+
+.medical-record-edit-loading {
+  display: flex;
+  min-height: 300px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: #65dfff;
+  background: rgba(15, 42, 72, 0.82);
+  border: 1px solid rgba(112, 176, 235, 0.2);
+  border-radius: 20px;
+}
+
+.medical-record-edit-loading p {
+  color: #b8d2ed;
+}
+
+.medical-record-edit-error-page {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 25px;
+  color: #ffb6b6;
+  background: rgba(220, 53, 69, 0.13);
+  border: 1px solid rgba(255, 90, 100, 0.35);
+  border-radius: 15px;
+}
+
+.medical-record-edit-error-page a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #65dfff;
+}
+
+.medical-record-edit-spin {
+  animation: medicalEditSpin 1s linear infinite;
+}
+
+@keyframes medicalEditOpen {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes medicalEditSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .medical-record-edit-page {
+    padding: 22px 14px;
+  }
+
+  .medical-record-edit-card-body {
+    padding: 20px;
+  }
+
+  .medical-record-edit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .medical-record-edit-group.full-width {
+    grid-column: auto;
+  }
+
+  .medical-record-edit-actions {
+    flex-direction: column-reverse;
+  }
+
+  .medical-record-edit-submit,
+  .medical-record-edit-cancel {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 480px) {
+  .medical-record-edit-header h1 {
+    font-size: 25px;
+  }
+
+  .medical-record-edit-card-header,
+  .medical-record-edit-card-body {
+    padding: 17px;
+  }
+
+  .medical-record-edit-card-header h2 {
+    font-size: 18px;
+  }
+
+  .medical-record-edit-back {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .medical-record-edit-card,
+  .medical-record-edit-alert {
+    animation: none;
+  }
+
+  .medical-record-edit-spin {
+    animation-duration: 2s;
+  }
+}

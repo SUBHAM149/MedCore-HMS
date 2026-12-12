@@ -1,0 +1,215 @@
+
+.medicine-registration-page {
+    min-height: 100vh;
+    padding: 35px 20px 60px;
+    color: #EAF3FF;
+    background:
+        radial-gradient(circle at 10% 10%, rgba(22, 134, 255, 0.18), transparent 35%),
+        radial-gradient(circle at 90% 85%, rgba(0, 185, 212, 0.13), transparent 35%),
+        #0B1E38;
+}
+
+.medicine-registration-card {
+    max-width: 1050px;
+    margin: auto;
+    overflow: hidden;
+    border: 1px solid rgba(110, 180, 255, 0.2);
+    border-radius: 22px;
+    background: rgba(16, 43, 75, 0.88);
+    box-shadow: 0 18px 55px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(15px);
+    animation: medicineCardOpen 0.65s ease both;
+}
+
+@keyframes medicineCardOpen {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.medicine-registration-header {
+    padding: 25px 30px;
+    background: linear-gradient(120deg, #1269D3, #087FAE, #00AFC4);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.medicine-registration-header h3 {
+    margin: 0;
+    color: #fff;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.medicine-registration-header p {
+    margin: 7px 0 0;
+    color: #E3F5FF;
+    font-size: 14px;
+}
+
+.medicine-registration-body {
+    padding: 30px;
+}
+
+.medicine-registration-page .form-label {
+    margin-bottom: 9px;
+    color: #D6E9FF;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.medicine-registration-page .form-control,
+.medicine-registration-page .form-select {
+    min-height: 48px;
+    padding: 11px 14px;
+    color: #F0F7FF;
+    background-color: #102B4B;
+    border: 1px solid #31577D;
+    border-radius: 11px;
+    transition: all 0.3s ease;
+}
+
+.medicine-registration-page .form-control::placeholder {
+    color: #8EACC9;
+}
+
+.medicine-registration-page .form-control:focus,
+.medicine-registration-page .form-select:focus {
+    color: #fff;
+    background-color: #15385D;
+    border-color: #00B9D4;
+    box-shadow: 0 0 0 4px rgba(0, 185, 212, 0.15);
+    transform: translateY(-2px);
+}
+
+.medicine-registration-page .form-select option {
+    color: #fff;
+    background: #102B4B;
+}
+
+.medicine-form-field {
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.medicine-registration-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+    padding-top: 23px;
+    border-top: 1px solid rgba(142, 172, 201, 0.2);
+}
+
+.medicine-register-btn,
+.medicine-cancel-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 46px;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.medicine-register-btn {
+    color: #fff;
+    background: linear-gradient(120deg, #1678E8, #00AFC4);
+    box-shadow: 0 7px 20px rgba(0, 145, 220, 0.22);
+}
+
+.medicine-register-btn:hover:not(:disabled) {
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 11px 25px rgba(0, 185, 212, 0.3);
+}
+
+.medicine-register-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.medicine-cancel-btn {
+    color: #D9E9F8;
+    background: #294866;
+}
+
+.medicine-cancel-btn:hover {
+    color: #fff;
+    background: #365D80;
+    transform: translateY(-3px);
+}
+
+.medicine-registration-error {
+    padding: 13px 16px;
+    color: #FFD9DE;
+    background: rgba(220, 53, 69, 0.15);
+    border: 1px solid rgba(255, 100, 120, 0.4);
+    border-radius: 11px;
+    animation: medicineErrorOpen 0.3s ease both;
+}
+
+@keyframes medicineErrorOpen {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.medicine-registration-loading {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.medicine-registration-loading .spinner-border {
+    width: 17px;
+    height: 17px;
+}
+
+@media (max-width: 768px) {
+    .medicine-registration-page {
+        padding: 20px 12px 40px;
+    }
+
+    .medicine-registration-header {
+        padding: 22px 20px;
+    }
+
+    .medicine-registration-header h3 {
+        font-size: 21px;
+    }
+
+    .medicine-registration-body {
+        padding: 22px 18px;
+    }
+
+    .medicine-registration-actions {
+        flex-direction: column;
+    }
+
+    .medicine-register-btn,
+    .medicine-cancel-btn {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .medicine-registration-card,
+    .medicine-form-field,
+    .medicine-registration-page * {
+        animation: none !important;
+        transition: none !important;
+    }
+}

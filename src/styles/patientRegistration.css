@@ -1,0 +1,302 @@
+
+/* PATIENT REGISTRATION - PREMIUM ANIMATED THEME */
+
+.patient-registration-page {
+    min-height: 100vh;
+    padding: 28px;
+    color: #EAF3FF;
+    background:
+        radial-gradient(circle at 10% 5%, rgba(22, 134, 255, 0.18), transparent 35%),
+        radial-gradient(circle at 90% 90%, rgba(0, 185, 212, 0.10), transparent 35%),
+        linear-gradient(135deg, #102B4B, #0B1E38);
+    animation: registrationEnter 0.8s ease both;
+}
+
+/* HEADER */
+
+.patient-registration-header {
+    position: relative;
+    overflow: hidden;
+    padding: 28px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #102B4B, #164875);
+    border: 1px solid rgba(0, 185, 212, 0.25);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    animation: registrationHeaderGlow 5s ease-in-out infinite alternate;
+}
+
+.patient-registration-header::after {
+    content: "";
+    position: absolute;
+    width: 170px;
+    height: 170px;
+    right: -55px;
+    top: -75px;
+    border-radius: 50%;
+    background: rgba(0, 185, 212, 0.14);
+    filter: blur(5px);
+    animation: registrationFloat 6s ease-in-out infinite;
+}
+
+.patient-registration-header h2 {
+    position: relative;
+    color: #FFFFFF;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.patient-registration-header p {
+    position: relative;
+    color: #B8D2ED;
+    margin-bottom: 0;
+}
+
+/* MAIN CARD */
+
+.patient-registration-card {
+    overflow: hidden;
+    background: linear-gradient(145deg, #16385C, #102B4B);
+    border: 1px solid rgba(0, 185, 212, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+    transition: all 0.35s ease;
+    animation: registrationCardOpen 0.8s ease both;
+}
+
+.patient-registration-card:hover {
+    border-color: rgba(0, 185, 212, 0.45);
+    box-shadow: 0 16px 40px rgba(22, 134, 255, 0.15);
+}
+
+.patient-registration-card .card-body {
+    padding: 30px;
+}
+
+/* SECTION TITLE */
+
+.patient-form-section-title {
+    color: #FFFFFF;
+    font-weight: 750;
+    border-bottom: 1px solid rgba(0, 185, 212, 0.3);
+    padding-bottom: 14px;
+    margin-bottom: 22px;
+}
+
+/* FORM GROUPS */
+
+.patient-form-group {
+    margin-bottom: 5px;
+    animation: registrationFieldOpen 0.65s ease both;
+}
+
+.patient-form-group .form-label {
+    color: #C6DDF5;
+    font-size: 14px;
+    font-weight: 650;
+    margin-bottom: 8px;
+}
+
+/* INPUTS */
+
+.patient-form-control {
+    width: 100%;
+    background: #0B1E38;
+    border: 1px solid rgba(110, 180, 255, 0.3);
+    border-radius: 10px;
+    padding: 12px 14px;
+    color: #FFFFFF;
+    transition: all 0.3s ease;
+}
+
+.patient-form-control:focus {
+    background: #0B1E38;
+    color: #FFFFFF;
+    border-color: #00B9D4;
+    box-shadow: 0 0 0 4px rgba(0, 185, 212, 0.13);
+    outline: none;
+    transform: translateY(-2px);
+}
+
+.patient-form-control::placeholder {
+    color: #91AFCF;
+}
+
+.patient-form-control option {
+    background: #102B4B;
+    color: #FFFFFF;
+}
+
+.patient-form-control:disabled {
+    background: #16385C;
+    color: #AFC6DF;
+    opacity: 0.7;
+}
+
+/* ACTION BUTTONS */
+
+.patient-form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(0, 185, 212, 0.2);
+}
+
+.patient-submit-btn {
+    background: linear-gradient(120deg, #1686FF, #00B9D4);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 26px;
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(0, 155, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.patient-submit-btn:hover:not(:disabled) {
+    color: #FFFFFF;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 185, 212, 0.3);
+}
+
+.patient-submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.patient-clear-btn {
+    border: 1px solid rgba(0, 185, 212, 0.4);
+    border-radius: 10px;
+    padding: 12px 25px;
+    color: #EAF3FF;
+    background: rgba(255, 255, 255, 0.05);
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.patient-clear-btn:hover {
+    color: #FFFFFF;
+    background: #1686FF;
+    border-color: #00B9D4;
+    transform: translateY(-3px);
+}
+
+/* MESSAGE */
+
+.patient-registration-message {
+    border-radius: 10px;
+    padding: 13px 16px;
+}
+
+/* REVEAL */
+
+.patient-registration-reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.patient-registration-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ANIMATIONS */
+
+@keyframes registrationEnter {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes registrationCardOpen {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes registrationFieldOpen {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes registrationFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(18px);
+    }
+}
+
+@keyframes registrationHeaderGlow {
+    from {
+        box-shadow: 0 10px 30px rgba(22, 134, 255, 0.08);
+    }
+    to {
+        box-shadow: 0 10px 35px rgba(0, 185, 212, 0.18);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .patient-registration-page {
+        padding: 14px;
+    }
+
+    .patient-registration-header {
+        padding: 20px;
+    }
+
+    .patient-registration-card .card-body {
+        padding: 18px;
+    }
+
+    .patient-form-actions {
+        flex-direction: column;
+    }
+
+    .patient-submit-btn,
+    .patient-clear-btn {
+        width: 100%;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .patient-registration-page,
+    .patient-registration-header,
+    .patient-registration-header::after,
+    .patient-registration-card,
+    .patient-form-group,
+    .patient-registration-reveal,
+    .patient-submit-btn,
+    .patient-clear-btn {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .patient-registration-reveal {
+        opacity: 1;
+        transform: none;
+    }
+}

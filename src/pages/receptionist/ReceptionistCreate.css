@@ -1,0 +1,217 @@
+
+.receptionist-create-page {
+  min-height: 100vh;
+  padding: 28px;
+  color: #eaf3ff;
+  background: linear-gradient(135deg, #102b4b, #0b1e38);
+}
+
+.receptionist-create-open {
+  animation: receptionistCreateOpen 0.75s ease-out both;
+}
+
+@keyframes receptionistCreateOpen {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.receptionist-create-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.receptionist-create-header span {
+  color: #00c4df;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.receptionist-create-header h2 {
+  margin: 8px 0;
+  color: #fff;
+  font-size: 27px;
+}
+
+.receptionist-create-header p {
+  margin: 0;
+  color: #b8d2ed;
+}
+
+.receptionist-create-back {
+  padding: 10px 16px;
+  border: 1px solid rgba(130, 190, 240, 0.3);
+  border-radius: 9px;
+  color: #d8ecff;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.07);
+  transition: 0.25s;
+}
+
+.receptionist-create-back:hover {
+  color: #fff;
+  border-color: #00b9d4;
+  transform: translateY(-2px);
+}
+
+.receptionist-create-card {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 28px;
+  border: 1px solid rgba(125, 180, 230, 0.2);
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.07);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+  animation: receptionistCreateOpen 0.8s ease-out 0.12s both;
+}
+
+.receptionist-create-card h3 {
+  margin: 0 0 7px;
+  color: #fff;
+  font-size: 21px;
+}
+
+.receptionist-create-subtitle {
+  margin-bottom: 25px;
+  color: #b8d2ed;
+  font-size: 13px;
+}
+
+.receptionist-create-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.receptionist-create-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.receptionist-create-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.receptionist-create-field label {
+  color: #d9eaff;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.receptionist-create-field input,
+.receptionist-create-field select {
+  width: 100%;
+  min-height: 45px;
+  padding: 11px 13px;
+  outline: none;
+  border: 1px solid rgba(130, 185, 235, 0.3);
+  border-radius: 9px;
+  color: #fff;
+  background: rgba(7, 25, 48, 0.75);
+  transition: 0.25s;
+}
+
+.receptionist-create-field input::placeholder {
+  color: #91abc7;
+}
+
+.receptionist-create-field select option {
+  color: #183153;
+  background: #fff;
+}
+
+.receptionist-create-field input:focus,
+.receptionist-create-field select:focus {
+  border-color: #00b9d4;
+  box-shadow: 0 0 0 3px rgba(0, 185, 212, 0.12);
+}
+
+.receptionist-create-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(150, 190, 230, 0.15);
+}
+
+.receptionist-create-cancel,
+.receptionist-create-actions button {
+  padding: 11px 19px;
+  border: none;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.receptionist-create-cancel {
+  color: #d9eaff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.receptionist-create-actions button {
+  color: #fff;
+  background: linear-gradient(110deg, #1686ff, #00b9d4);
+}
+
+.receptionist-create-actions button:hover:not(:disabled),
+.receptionist-create-cancel:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.receptionist-create-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.receptionist-create-error {
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  color: #ffcaca;
+  background: rgba(220, 53, 69, 0.15);
+}
+
+@media (max-width: 650px) {
+  .receptionist-create-page {
+    padding: 17px;
+  }
+
+  .receptionist-create-card {
+    padding: 19px;
+  }
+
+  .receptionist-create-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .receptionist-create-field.full-width {
+    grid-column: auto;
+  }
+
+  .receptionist-create-header h2 {
+    font-size: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .receptionist-create-open,
+  .receptionist-create-card {
+    animation: none;
+  }
+}

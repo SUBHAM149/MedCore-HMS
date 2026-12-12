@@ -1,0 +1,156 @@
+
+.prescription-edit-page {
+  min-height: 100vh;
+  padding: 30px;
+  color: #EAF3FF;
+  background: linear-gradient(135deg, #0B1E38, #102B4B);
+  animation: prescriptionEditOpen 0.5s ease;
+}
+
+@keyframes prescriptionEditOpen {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.prescription-edit-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.prescription-edit-header h2 {
+  color: #00B9D4;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.prescription-edit-header p {
+  color: #B8D2ED;
+  margin: 0;
+}
+
+.prescription-edit-back,
+.prescription-cancel-btn {
+  text-decoration: none;
+  color: #EAF3FF;
+  background: #183858;
+  border: 1px solid #41658B;
+  border-radius: 10px;
+  padding: 11px 18px;
+  font-weight: 700;
+}
+
+.prescription-edit-card {
+  padding: 28px;
+  border: 1px solid #2B5278;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #173858, #102B4B);
+  box-shadow: 0 15px 35px #0004;
+}
+
+.prescription-edit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.prescription-edit-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.prescription-edit-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.prescription-edit-field label {
+  color: #B8D2ED;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.prescription-edit-field input,
+.prescription-edit-field select,
+.prescription-edit-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  color: #EAF3FF;
+  background: #0B1E38;
+  border: 1px solid #31577C;
+  border-radius: 10px;
+  outline: none;
+  font: inherit;
+  transition: 0.3s ease;
+}
+
+.prescription-edit-field select option {
+  background: #102B4B;
+  color: #EAF3FF;
+}
+
+.prescription-edit-field input:focus,
+.prescription-edit-field select:focus,
+.prescription-edit-field textarea:focus {
+  border-color: #00B9D4;
+  box-shadow: 0 0 0 3px #00B9D422;
+}
+
+.prescription-edit-field textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.prescription-edit-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid #31577C;
+}
+
+.prescription-edit-actions button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 22px;
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+  background: linear-gradient(135deg, #1686FF, #00B9D4);
+  transition: 0.3s ease;
+}
+
+.prescription-edit-actions button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px #0005;
+}
+
+.prescription-edit-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.prescription-edit-error {
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  border: 1px solid #B94A55;
+  border-radius: 10px;
+  color: #FFB4B4;
+  background: #5A2630;
+}
+
+@media (max-width: 650px) {
+  .prescription-edit-page { padding: 18px; }
+  .prescription-edit-card { padding: 18px; }
+  .prescription-edit-grid { grid-template-columns: 1fr; }
+  .prescription-edit-field.full-width { grid-column: auto; }
+  .prescription-edit-actions { flex-direction: column-reverse; }
+  .prescription-edit-actions a,
+  .prescription-edit-actions button { width: 100%; text-align: center; }
+}

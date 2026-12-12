@@ -1,0 +1,219 @@
+.receptionist-edit-page {
+  min-height: 100vh;
+  padding: 30px;
+  color: #eaf3ff;
+  background: linear-gradient(135deg, #0b1e38, #102b4b);
+}
+
+.receptionist-edit-open {
+  animation: receptionistEditOpen 0.6s ease both;
+}
+
+@keyframes receptionistEditOpen {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.receptionist-edit-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.receptionist-edit-tag {
+  color: #00c6df;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.receptionist-edit-header h2 {
+  margin: 10px 0;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.receptionist-edit-header p {
+  color: #b8d2ed;
+  margin: 0;
+}
+
+.receptionist-edit-back,
+.receptionist-edit-cancel {
+  display: inline-block;
+  padding: 11px 18px;
+  border: 1px solid #527ba5;
+  border-radius: 10px;
+  background: #ffffff0d;
+  color: #eaf3ff;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.receptionist-edit-back:hover,
+.receptionist-edit-cancel:hover {
+  color: #fff;
+  background: #1686ff30;
+  transform: translateY(-2px);
+}
+
+.receptionist-edit-card {
+  max-width: 1050px;
+  margin: auto;
+  padding: 28px;
+  border: 1px solid #ffffff20;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #17395d, #102b4b);
+  box-shadow: 0 15px 40px #00000035;
+}
+
+.receptionist-edit-section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #ffffff20;
+}
+
+.receptionist-edit-section-title span {
+  font-size: 23px;
+}
+
+.receptionist-edit-section-title h3 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.receptionist-edit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.receptionist-edit-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.receptionist-edit-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.receptionist-edit-field label {
+  color: #c9e1fa;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.receptionist-edit-field input,
+.receptionist-edit-field select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #527ba5;
+  border-radius: 10px;
+  outline: none;
+  background: #0b1e38;
+  color: #eaf3ff;
+  font-size: 14px;
+  transition: 0.25s ease;
+}
+
+.receptionist-edit-field input:focus,
+.receptionist-edit-field select:focus {
+  border-color: #00c6df;
+  box-shadow: 0 0 0 3px #00c6df20;
+}
+
+.receptionist-edit-field input::placeholder {
+  color: #7898b8;
+}
+
+.receptionist-edit-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 13px;
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid #ffffff20;
+}
+
+.receptionist-edit-actions button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(120deg, #1686ff, #00aeca);
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.receptionist-edit-actions button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px #1686ff40;
+}
+
+.receptionist-edit-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.receptionist-edit-alert {
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.receptionist-edit-alert.error {
+  background: #ff45451a;
+  color: #ffaaaa;
+  border: 1px solid #ff454550;
+}
+
+.receptionist-edit-alert.success {
+  background: #00c8791a;
+  color: #8df5c3;
+  border: 1px solid #00c87950;
+}
+
+@media (max-width: 650px) {
+  .receptionist-edit-page {
+    padding: 18px;
+  }
+
+  .receptionist-edit-card {
+    padding: 20px;
+  }
+
+  .receptionist-edit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .receptionist-edit-field.full-width {
+    grid-column: auto;
+  }
+
+  .receptionist-edit-actions {
+    flex-direction: column-reverse;
+  }
+
+  .receptionist-edit-actions button,
+  .receptionist-edit-cancel {
+    width: 100%;
+    text-align: center;
+  }
+}

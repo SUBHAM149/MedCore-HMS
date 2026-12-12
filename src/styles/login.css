@@ -1,0 +1,225 @@
+
+/* =====================================
+   MEDCORE HMS - PREMIUM LOGIN DESIGN
+===================================== */
+
+.login-page {
+    min-height: 100vh;
+    padding: 30px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #071d42, #104d82, #1687c9);
+}
+
+/* Animated background circles */
+
+.login-page::before,
+.login-page::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.07);
+    animation: loginFloat 8s ease-in-out infinite alternate;
+}
+
+.login-page::before {
+    width: 350px;
+    height: 350px;
+    top: -120px;
+    left: -100px;
+}
+
+.login-page::after {
+    width: 450px;
+    height: 450px;
+    bottom: -200px;
+    right: -100px;
+    animation-delay: 2s;
+}
+
+@keyframes loginFloat {
+    from {
+        transform: translateY(0) rotate(0deg);
+    }
+    to {
+        transform: translateY(-35px) rotate(15deg);
+    }
+}
+
+/* Login wrapper */
+
+.login-wrapper {
+    width: 100%;
+    max-width: 460px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Login card */
+
+.login-card {
+    background: rgba(255, 255, 255, 0.97);
+    padding: 38px;
+    border-radius: 24px;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    opacity: 0;
+    transform: translateY(35px) scale(0.97);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.login-card.login-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* Login heading */
+
+.login-logo {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    font-size: 34px;
+    background: linear-gradient(135deg, #d8edff, #e8f7ff);
+    box-shadow: 0 8px 20px rgba(21, 113, 190, 0.12);
+}
+
+.login-title {
+    color: #123765;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: #8493a7;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Form labels */
+
+.login-form .form-label {
+    color: #27476d;
+    font-weight: 650;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+/* Input fields */
+
+.login-input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dce7f3;
+    border-radius: 12px;
+    background: #f8fbff;
+    color: #173c70;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.login-input:focus {
+    border-color: #2588d7;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(37, 136, 215, 0.12);
+}
+
+/* Login button */
+
+.login-submit {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-weight: 750;
+    font-size: 15px;
+    background: linear-gradient(110deg, #1254a0, #168bd0);
+    box-shadow: 0 8px 20px rgba(22, 113, 190, 0.23);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.login-submit:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(22, 113, 190, 0.35);
+}
+
+.login-submit:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* Error message */
+
+.login-error {
+    padding: 12px 15px;
+    border-radius: 10px;
+    background: #fff0f0;
+    border: 1px solid #ffd1d1;
+    color: #c62828;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Back to home */
+
+.login-back {
+    display: inline-block;
+    margin-top: 25px;
+    color: #1769aa;
+    font-size: 14px;
+    font-weight: 650;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.login-back:hover {
+    color: #0b3d76;
+    transform: translateX(-4px);
+}
+
+/* Footer */
+
+.login-footer {
+    text-align: center;
+    margin-top: 22px;
+    color: #a8c9e8;
+    font-size: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+    .login-card {
+        padding: 27px 22px;
+        border-radius: 19px;
+    }
+
+    .login-title {
+        font-size: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .login-page::before,
+    .login-page::after {
+        animation: none;
+    }
+
+    .login-card {
+        transition: none;
+        opacity: 1;
+        transform: none;
+    }
+}

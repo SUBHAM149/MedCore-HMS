@@ -1,0 +1,268 @@
+
+.prescription-page {
+  min-height: 100vh;
+  padding: 30px;
+  color: #eaf3ff;
+  background: linear-gradient(135deg, #081a30, #102b4b, #0b1e38);
+}
+
+.prescription-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.prescription-eyebrow {
+  color: #00b9d4;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.prescription-header h2 {
+  margin: 8px 0;
+  font-weight: 800;
+}
+
+.prescription-header p {
+  color: #b8d2ed;
+}
+
+.prescription-add-btn,
+.prescription-view-btn,
+.prescription-edit-btn {
+  display: inline-block;
+  padding: 9px 14px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.prescription-add-btn {
+  background: linear-gradient(110deg, #1686ff, #00b9d4);
+}
+
+.prescription-view-btn {
+  margin-right: 7px;
+  background: #087fba;
+}
+
+.prescription-edit-btn {
+  background: #146c91;
+}
+
+.prescription-add-btn:hover,
+.prescription-view-btn:hover,
+.prescription-edit-btn:hover {
+  color: white;
+  transform: translateY(-2px);
+  filter: brightness(1.15);
+}
+
+.prescription-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.prescription-stat-card,
+.prescription-table-card {
+  padding: 22px;
+  border: 1px solid rgba(91, 170, 255, 0.22);
+  border-radius: 16px;
+  background: rgba(15, 42, 72, 0.85);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.prescription-stat-card span {
+  color: #b8d2ed;
+  font-size: 14px;
+}
+
+.prescription-stat-card h2 {
+  margin: 12px 0 0;
+  color: #00c4e5;
+  font-size: 30px;
+}
+
+.prescription-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.prescription-table-header h3 {
+  color: #eaf3ff;
+  font-size: 19px;
+}
+
+.prescription-table-header input {
+  max-width: 280px;
+  width: 100%;
+  padding: 11px 14px;
+  color: #eaf3ff;
+  background: #0b1e38;
+  border: 1px solid #31577d;
+  border-radius: 9px;
+  outline: none;
+}
+
+.prescription-table-header input:focus {
+  border-color: #00b9d4;
+}
+
+.prescription-table-wrapper {
+  overflow-x: auto;
+}
+
+.prescription-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.prescription-table th,
+.prescription-table td {
+  padding: 15px 12px;
+  text-align: left;
+  border-bottom: 1px solid rgba(184, 210, 237, 0.13);
+}
+
+.prescription-table th {
+  color: #00c4e5;
+  font-size: 13px;
+  background: rgba(8, 26, 48, 0.65);
+}
+
+.prescription-table td {
+  color: #d9eaff;
+  font-size: 13px;
+}
+
+.prescription-table tbody tr:hover {
+  background: rgba(22, 134, 255, 0.08);
+}
+
+.prescription-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  background: rgba(22, 134, 255, 0.18);
+}
+
+.prescription-status.active {
+  color: #7cf0c0;
+}
+
+.prescription-status.inactive,
+.prescription-status.deleted {
+  color: #ffaaaa;
+}
+
+.prescription-status.pending {
+  color: #ffd780;
+}
+
+.prescription-message {
+  padding: 25px;
+  color: #b8d2ed;
+  text-align: center;
+}
+
+.prescription-error {
+  margin-bottom: 15px;
+  padding: 12px;
+  color: #ffd5d5;
+  background: rgba(220, 53, 69, 0.15);
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .prescription-page {
+    padding: 18px;
+  }
+
+  .prescription-header,
+  .prescription-table-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .prescription-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .prescription-table-header input {
+    max-width: 100%;
+  }
+}
+/* Smooth page opening animation */
+.page-soft-open {
+  animation: prescriptionPageOpen 0.8s ease-out both;
+}
+
+@keyframes prescriptionPageOpen {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Smooth appearance of individual sections */
+.prescription-header,
+.prescription-stat-card,
+.prescription-table-card {
+  animation: prescriptionSectionOpen 0.7s ease-out both;
+}
+
+.prescription-stat-card:nth-child(1) {
+  animation-delay: 0.12s;
+}
+
+.prescription-stat-card:nth-child(2) {
+  animation-delay: 0.22s;
+}
+
+.prescription-stat-card:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
+.prescription-table-card {
+  animation-delay: 0.4s;
+}
+
+@keyframes prescriptionSectionOpen {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-soft-open,
+  .prescription-header,
+  .prescription-stat-card,
+  .prescription-table-card {
+    animation: none;
+  }
+}

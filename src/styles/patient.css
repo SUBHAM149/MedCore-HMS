@@ -1,0 +1,328 @@
+
+/* PATIENT MANAGEMENT - PREMIUM ANIMATED THEME */
+
+.patient-page {
+    padding: 20px;
+    color: #EAF3FF;
+    background: linear-gradient(135deg, #102B4B, #0B1E38);
+    min-height: 100vh;
+    animation: patientPageEnter 0.8s ease both;
+}
+
+/* HEADER */
+
+.patient-header {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(120deg, #163B63, #102B4B);
+    border: 1px solid rgba(0, 185, 212, 0.25);
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+    animation: patientHeaderGlow 5s ease-in-out infinite alternate;
+}
+
+.patient-header::before {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    right: -55px;
+    top: -75px;
+    background: rgba(0, 185, 212, 0.13);
+    border-radius: 50%;
+    filter: blur(5px);
+    animation: patientFloat 6s ease-in-out infinite;
+}
+
+.patient-header h2 {
+    position: relative;
+    color: #FFFFFF;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.patient-header p {
+    position: relative;
+    margin-bottom: 0;
+    color: #B9D5F2;
+}
+
+/* ADD PATIENT BUTTON */
+
+.patient-add-btn {
+    position: relative;
+    display: inline-block;
+    background: linear-gradient(135deg, #1686FF, #00B9D4);
+    border: none;
+    border-radius: 11px;
+    padding: 12px 22px;
+    color: #FFFFFF;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.35s ease;
+    box-shadow: 0 5px 18px rgba(22, 134, 255, 0.25);
+}
+
+.patient-add-btn:hover {
+    color: #FFFFFF;
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 10px 28px rgba(0, 185, 212, 0.35);
+}
+
+/* MAIN CARD */
+
+.patient-card {
+    background: linear-gradient(145deg, #16385C, #102B4B);
+    border: 1px solid rgba(110, 180, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.patient-card:hover {
+    box-shadow: 0 16px 40px rgba(22, 134, 255, 0.13);
+}
+
+.patient-card-body {
+    padding: 25px;
+}
+
+/* TOOLBAR */
+
+.patient-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.patient-search {
+    max-width: 350px;
+    min-width: 220px;
+    background: #0B1E38;
+    color: #FFFFFF;
+    border: 1px solid rgba(110, 180, 255, 0.3);
+    border-radius: 11px;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+
+.patient-search::placeholder {
+    color: #9BB6D2;
+}
+
+.patient-search:focus {
+    background: #0B1E38;
+    color: #FFFFFF;
+    border-color: #00B9D4;
+    box-shadow: 0 0 0 4px rgba(0, 185, 212, 0.13);
+    outline: none;
+}
+
+.patient-refresh-btn {
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.patient-refresh-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(22, 134, 255, 0.2);
+}
+
+.patient-total {
+    color: #B9D5F2;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* PATIENT TABLE */
+
+.patient-table {
+    margin-bottom: 0;
+    white-space: nowrap;
+    color: #EAF3FF;
+    border-color: rgba(110, 180, 255, 0.15);
+}
+
+.patient-table thead th {
+    background: #0B1E38;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    padding: 17px 13px;
+    border-bottom: 1px solid rgba(0, 185, 212, 0.4);
+}
+
+.patient-table tbody td {
+    background: transparent;
+    color: #D8E9FC;
+    padding: 16px 13px;
+    font-size: 14px;
+    border-color: rgba(110, 180, 255, 0.13);
+    vertical-align: middle;
+}
+
+.patient-table tbody tr {
+    transition: all 0.3s ease;
+    animation: patientRowEnter 0.5s ease both;
+}
+
+.patient-table tbody tr:hover {
+    background: rgba(22, 134, 255, 0.13);
+    transform: scale(1.003);
+}
+
+.patient-code {
+    color: #00D5F2;
+    font-weight: 800;
+}
+
+/* VIEW BUTTON */
+
+.patient-view-btn {
+    border-radius: 8px;
+    padding: 6px 15px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.patient-view-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 185, 212, 0.25);
+}
+
+/* LOADING AND EMPTY STATES */
+
+.patient-loading {
+    text-align: center;
+    padding: 45px 15px;
+    color: #00B9D4;
+    font-weight: 700;
+}
+
+.patient-empty {
+    text-align: center;
+    padding: 45px 15px !important;
+    color: #B9D5F2 !important;
+}
+
+.patient-error {
+    border-radius: 10px;
+}
+
+/* REVEAL ANIMATION */
+
+.patient-reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.patient-reveal.patient-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* KEYFRAMES */
+
+@keyframes patientPageEnter {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes patientRowEnter {
+    from {
+        opacity: 0;
+        transform: translateX(-12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes patientFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(18px);
+    }
+}
+
+@keyframes patientHeaderGlow {
+    from {
+        box-shadow: 0 10px 30px rgba(22, 134, 255, 0.08);
+    }
+    to {
+        box-shadow: 0 10px 35px rgba(0, 185, 212, 0.18);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .patient-page {
+        padding: 10px;
+    }
+
+    .patient-header {
+        padding: 20px;
+    }
+
+    .patient-card-body {
+        padding: 15px;
+    }
+
+    .patient-toolbar {
+        align-items: stretch;
+    }
+
+    .patient-search {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .patient-refresh-btn,
+    .patient-add-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .patient-page,
+    .patient-header,
+    .patient-header::before,
+    .patient-table tbody tr,
+    .patient-reveal,
+    .patient-add-btn,
+    .patient-view-btn,
+    .patient-card {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .patient-reveal {
+        opacity: 1;
+        transform: none;
+    }
+}

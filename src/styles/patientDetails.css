@@ -1,0 +1,331 @@
+
+/* PATIENT DETAILS - PREMIUM ANIMATED THEME */
+
+.patient-details-page {
+    min-height: 100vh;
+    padding: 28px;
+    color: #EAF3FF;
+    background:
+        radial-gradient(circle at 10% 5%, rgba(22, 134, 255, 0.18), transparent 35%),
+        radial-gradient(circle at 90% 90%, rgba(0, 185, 212, 0.10), transparent 35%),
+        linear-gradient(135deg, #102B4B, #0B1E38);
+    animation: patientDetailsPageOpen 0.8s ease both;
+}
+
+/* HEADER */
+
+.patient-details-header {
+    position: relative;
+    overflow: hidden;
+    padding: 28px;
+    background: linear-gradient(135deg, #102B4B, #164875);
+    border: 1px solid rgba(0, 185, 212, 0.25);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    animation: patientDetailsHeaderGlow 5s ease-in-out infinite alternate;
+}
+
+.patient-details-header::after {
+    content: "";
+    position: absolute;
+    width: 170px;
+    height: 170px;
+    right: -55px;
+    top: -75px;
+    border-radius: 50%;
+    background: rgba(0, 185, 212, 0.14);
+    filter: blur(5px);
+    animation: patientDetailsFloat 6s ease-in-out infinite;
+}
+
+.patient-details-header h2 {
+    position: relative;
+    color: #FFFFFF;
+    font-weight: 800;
+}
+
+.patient-details-header p {
+    position: relative;
+    color: #B8D2ED;
+}
+
+/* MAIN CARD */
+
+.patient-details-card {
+    overflow: hidden;
+    background: linear-gradient(145deg, #16385C, #102B4B);
+    border: 1px solid rgba(0, 185, 212, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    animation: patientDetailsCardOpen 0.8s ease both;
+}
+
+.patient-details-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(0, 185, 212, 0.5);
+    box-shadow: 0 14px 35px rgba(0, 155, 255, 0.16);
+}
+
+.patient-details-card .card-body {
+    padding: 30px;
+}
+
+/* WHITE HEADINGS */
+
+.patient-details-card h3,
+.patient-details-card h4,
+.patient-details-card h5 {
+    color: #FFFFFF !important;
+    font-weight: 750;
+}
+
+/* PROFILE */
+
+.patient-details-profile {
+    position: relative;
+    overflow: hidden;
+    padding: 22px;
+    border-radius: 15px;
+    background: linear-gradient(120deg, #164875, #102B4B);
+    border: 1px solid rgba(0, 185, 212, 0.25);
+    animation: patientDetailsProfileOpen 0.9s ease both;
+}
+
+.patient-details-profile h4 {
+    color: #FFFFFF;
+    font-weight: 750;
+}
+
+.patient-details-badge {
+    display: inline-block;
+    color: #FFFFFF;
+    background: linear-gradient(120deg, #1686FF, #00B9D4);
+    border-radius: 20px;
+    padding: 8px 15px;
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 5px 15px rgba(0, 185, 212, 0.2);
+    animation: patientDetailsBadgeGlow 3s ease-in-out infinite alternate;
+}
+
+/* DETAIL ITEMS */
+
+.patient-detail-item {
+    height: 100%;
+    padding: 17px;
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(132, 187, 240, 0.18);
+    border-radius: 13px;
+    transition: all 0.35s ease;
+    animation: patientDetailItemOpen 0.65s ease both;
+}
+
+.patient-detail-item:hover {
+    transform: translateY(-6px) scale(1.015);
+    background: rgba(22, 134, 255, 0.12);
+    border-color: #00B9D4;
+    box-shadow: 0 8px 22px rgba(0, 185, 212, 0.15);
+}
+
+.patient-detail-label {
+    display: block;
+    color: #8EACC9;
+    font-size: 12px;
+    font-weight: 650;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.patient-detail-value {
+    color: #EAF3FF;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+}
+
+/* BUTTONS */
+
+.patient-details-edit-btn {
+    border: none;
+    border-radius: 10px;
+    padding: 11px 22px;
+    background: linear-gradient(120deg, #1686FF, #00B9D4);
+    color: #FFFFFF;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 18px rgba(0, 155, 255, 0.2);
+}
+
+.patient-details-edit-btn:hover {
+    color: #FFFFFF;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 185, 212, 0.3);
+}
+
+.patient-details-back-btn {
+    border: 1px solid rgba(0, 185, 212, 0.4);
+    border-radius: 10px;
+    padding: 10px 20px;
+    color: #EAF3FF;
+    background: rgba(255, 255, 255, 0.05);
+    font-weight: 650;
+    transition: all 0.3s ease;
+}
+
+.patient-details-back-btn:hover {
+    color: #FFFFFF;
+    background: #1686FF;
+    border-color: #00B9D4;
+    transform: translateY(-3px);
+}
+
+/* LOADING */
+
+.patient-details-loading {
+    padding: 40px;
+    text-align: center;
+    color: #00B9D4;
+    font-weight: 650;
+}
+
+.patient-details-alert {
+    border-radius: 12px;
+    padding: 18px;
+}
+
+/* REVEAL */
+
+.patient-details-reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.patient-details-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ANIMATIONS */
+
+@keyframes patientDetailsPageOpen {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes patientDetailsCardOpen {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes patientDetailsProfileOpen {
+    from {
+        opacity: 0;
+        transform: translateX(-18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes patientDetailItemOpen {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes patientDetailsFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(18px);
+    }
+}
+
+@keyframes patientDetailsHeaderGlow {
+    from {
+        box-shadow: 0 10px 30px rgba(22, 134, 255, 0.08);
+    }
+    to {
+        box-shadow: 0 10px 35px rgba(0, 185, 212, 0.18);
+    }
+}
+
+@keyframes patientDetailsBadgeGlow {
+    from {
+        box-shadow: 0 5px 15px rgba(0, 185, 212, 0.15);
+    }
+    to {
+        box-shadow: 0 5px 22px rgba(0, 185, 212, 0.4);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .patient-details-page {
+        padding: 14px;
+    }
+
+    .patient-details-header {
+        padding: 19px;
+    }
+
+    .patient-details-card .card-body {
+        padding: 18px;
+    }
+
+    .patient-details-actions {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .patient-details-actions a,
+    .patient-details-actions button {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .patient-details-page,
+    .patient-details-header,
+    .patient-details-header::after,
+    .patient-details-card,
+    .patient-details-profile,
+    .patient-detail-item,
+    .patient-details-badge,
+    .patient-details-reveal,
+    .patient-details-edit-btn,
+    .patient-details-back-btn {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .patient-details-reveal {
+        opacity: 1;
+        transform: none;
+    }
+}

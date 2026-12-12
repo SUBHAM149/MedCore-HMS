@@ -1,0 +1,375 @@
+
+.medical-record-details-page {
+    min-height: 100vh;
+    padding: 30px 20px;
+    background:
+        radial-gradient(circle at top left, rgba(22, 134, 255, 0.16), transparent 35%),
+        linear-gradient(135deg, #07172c, #102b4b 55%, #07172c);
+    color: #eaf3ff;
+}
+
+.medical-record-details-container {
+    max-width: 1250px;
+    margin: auto;
+}
+
+.medical-record-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    padding: 27px;
+    margin-bottom: 25px;
+    border: 1px solid rgba(92, 174, 255, 0.22);
+    border-radius: 20px;
+    background: linear-gradient(135deg, rgba(21, 59, 99, 0.92), rgba(8, 29, 53, 0.95));
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.22);
+}
+
+.medical-record-header-title {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.medical-record-main-icon {
+    width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+    color: white;
+    font-size: 27px;
+    background: linear-gradient(135deg, #1686ff, #00b9d4);
+    box-shadow: 0 8px 22px rgba(0, 185, 212, 0.25);
+}
+
+.medical-record-eyebrow {
+    color: #55d8f0;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.medical-record-details-header h2 {
+    margin: 5px 0;
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.medical-record-details-header p {
+    margin: 0;
+    color: #b8d2ed;
+}
+
+.medical-record-header-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.medical-record-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px 17px;
+    border: 1px solid transparent;
+    border-radius: 11px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.medical-record-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.medical-record-btn.edit {
+    color: white;
+    background: linear-gradient(135deg, #1686ff, #0870d8);
+}
+
+.medical-record-btn.secondary {
+    color: #d9ecff;
+    border-color: rgba(160, 204, 255, 0.3);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.medical-record-btn.refresh {
+    color: white;
+    background: linear-gradient(135deg, #087fbd, #00aebd);
+}
+
+.medical-record-section {
+    padding: 25px;
+    margin-bottom: 23px;
+    border: 1px solid rgba(104, 174, 255, 0.18);
+    border-radius: 18px;
+    background: rgba(13, 39, 68, 0.82);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+    backdrop-filter: blur(12px);
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.medical-record-section:hover {
+    border-color: rgba(0, 185, 212, 0.42);
+}
+
+.medical-record-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 17px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(150, 193, 235, 0.15);
+    color: #50d4ed;
+}
+
+.medical-record-section-heading h4 {
+    margin: 0;
+    color: #edf6ff;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.medical-record-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.medical-record-info-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid rgba(128, 184, 239, 0.13);
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.035);
+    transition: all 0.3s ease;
+}
+
+.medical-record-info-item:hover {
+    transform: translateY(-3px);
+    border-color: rgba(0, 185, 212, 0.4);
+    background: rgba(22, 134, 255, 0.09);
+}
+
+.medical-record-info-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    color: #5ddcf1;
+    background: rgba(22, 134, 255, 0.15);
+}
+
+.medical-record-info-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.medical-record-info-content span {
+    color: #9ebcdb;
+    font-size: 12px;
+}
+
+.medical-record-info-content strong {
+    overflow-wrap: anywhere;
+    color: #f0f7ff;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.medical-record-clinical-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.medical-record-clinical-card {
+    padding: 20px;
+    border: 1px solid rgba(115, 177, 239, 0.16);
+    border-radius: 15px;
+    background: linear-gradient(145deg, rgba(24, 62, 101, 0.65), rgba(9, 29, 52, 0.75));
+    transition: all 0.3s ease;
+}
+
+.medical-record-clinical-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(0, 185, 212, 0.45);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.medical-record-clinical-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.medical-record-clinical-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    color: #5bdcf0;
+    background: rgba(0, 185, 212, 0.12);
+}
+
+.medical-record-clinical-heading h5 {
+    margin: 0;
+    color: #eaf4ff;
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.medical-record-clinical-card p {
+    margin: 0;
+    color: #b8d2ed;
+    font-size: 14px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.medical-record-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px 2px;
+}
+
+.medical-record-footer span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #91b2d4;
+    font-size: 12px;
+}
+
+.medical-record-alert {
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 100, 100, 0.3);
+    border-radius: 12px;
+    color: #ffd0d0;
+    background: rgba(150, 30, 45, 0.2);
+}
+
+.medical-record-loading,
+.medical-record-error {
+    min-height: 65vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.medical-record-loading h4,
+.medical-record-error h4 {
+    margin-top: 18px;
+    color: #edf6ff;
+}
+
+.medical-record-loading p,
+.medical-record-error p {
+    color: #a9c5e2;
+}
+
+.medical-record-spinner {
+    width: 48px;
+    height: 48px;
+    border: 4px solid rgba(255, 255, 255, 0.12);
+    border-top-color: #00b9d4;
+    border-radius: 50%;
+    animation: medicalRecordSpin 0.8s linear infinite;
+}
+
+.medical-record-error > svg {
+    color: #ff8585;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+@keyframes medicalRecordSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .medical-record-details-page {
+        padding: 18px 12px;
+    }
+
+    .medical-record-details-header {
+        padding: 20px;
+    }
+
+    .medical-record-details-header h2 {
+        font-size: 21px;
+    }
+
+    .medical-record-header-actions {
+        width: 100%;
+    }
+
+    .medical-record-header-actions .medical-record-btn {
+        flex: 1;
+    }
+
+    .medical-record-info-grid,
+    .medical-record-clinical-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .medical-record-section {
+        padding: 18px;
+    }
+
+    .medical-record-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 420px) {
+    .medical-record-header-title {
+        align-items: flex-start;
+    }
+
+    .medical-record-main-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 21px;
+    }
+
+    .medical-record-header-actions {
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .medical-record-details-page *,
+    .medical-record-details-page *::before,
+    .medical-record-details-page *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

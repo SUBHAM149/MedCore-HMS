@@ -2,22 +2,18 @@
 
 ### Intelligent Healthcare. Seamless Management. Better Patient Care.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk" alt="Java 21">
-  <img src="https://img.shields.io/badge/Spring_Boot-3.5.4-6DB33F?style=for-the-badge&logo=springboot" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react" alt="React">
-  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql" alt="MySQL">
-</p>
+![Java](https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.5.4-6DB33F?style=for-the-badge&logo=springboot)
+![React](https://img.shields.io/badge/React-Vite-61DAFB?style=for-the-badge&logo=react)
+![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql)
 
-<p align="center">
-  <strong>A Modern Full-Stack Hospital Management System</strong>
-</p>
+**A Modern Full-Stack Hospital Management System**
 
 ---
 
 ## 🌟 Project Overview
 
-MedCore HMS is a full-stack Hospital Management System built using Java Spring Boot, React.js, and MySQL. It provides a centralized platform for managing hospital operations, patient records, medical staff, appointments, billing, prescriptions, inventory, and analytics.
+MedCore HMS is a full-stack Hospital Management System developed using Java Spring Boot, React.js, and MySQL. It provides a centralized platform for managing hospital operations, patient records, medical staff, appointments, billing, prescriptions, inventory, and analytics.
 
 ## ✨ Key Features
 
@@ -47,7 +43,7 @@ MedCore HMS is a full-stack Hospital Management System built using Java Spring B
 
 **API Documentation:** Swagger / OpenAPI.
 
-## 🏗️ Architecture
+## 🏗️ Application Architecture
 
 ```text
 Users
@@ -62,30 +58,6 @@ Spring Boot Backend
   | JPA / Hibernate
   v
 MySQL Database
-```
-
-## 📂 Project Structure
-
-```text
-MedCore-HMS/
-├── Backend/
-│   ├── src/
-│   └── pom.xml
-│
-├── Frontend/
-│   ├── public/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── context/
-│   │   ├── hooks/
-│   │   ├── layouts/
-│   │   ├── pages/
-│   │   ├── routes/
-│   │   ├── services/
-│   │   └── utils/
-│   └── package.json
-│
-└── README.md
 ```
 
 ## ⚙️ Local Setup
@@ -115,7 +87,7 @@ CREATE DATABASE medcore_hms_db;
 
 Configure your MySQL connection and JWT secret in the backend configuration.
 
-Run:
+Run the backend:
 
 ```bash
 mvn clean install
@@ -126,19 +98,19 @@ Backend: `http://localhost:8080`
 
 ### Frontend Setup
 
-Navigate to the frontend folder, install dependencies and start Vite:
+Navigate to the frontend directory:
 
 ```bash
 npm install
 ```
 
-Create `.env`:
+Create a local `.env` file:
 
 ```env
 VITE_API_BASE_URL=http://localhost:8080/api
 ```
 
-Run:
+Start the frontend:
 
 ```bash
 npm run dev
@@ -157,11 +129,11 @@ Frontend: `http://localhost:5173`
 
 ## 🗄️ Database
 
-MySQL stores hospital users, roles, patients, doctors, nurses, receptionists, appointments, billing, payments, medical records, prescriptions, medicines, inventory, rooms, notifications, and audit logs.
+MySQL manages hospital users, roles, patients, doctors, nurses, receptionists, appointments, billing, payments, medical records, prescriptions, medicines, inventory, rooms, notifications, and audit logs.
 
 ## 📖 API Documentation
 
-The backend uses Swagger / OpenAPI for REST API documentation. Access the configured Swagger UI endpoint after starting the backend.
+The backend uses Swagger / OpenAPI for REST API documentation. Open the configured Swagger UI endpoint after starting the backend.
 
 ## 🎨 User Interface
 
@@ -174,7 +146,7 @@ The backend uses Swagger / OpenAPI for REST API documentation. Access the config
 
 ## 🧪 Testing
 
-Core frontend and backend workflows have been tested locally. Further automated testing and code coverage reporting can be added using JUnit 5 and JaCoCo.
+Core frontend and backend workflows have been tested locally. Automated testing and code coverage reporting can be extended using JUnit 5 and JaCoCo.
 
 ## 🚀 Future Enhancements
 
@@ -213,10 +185,6 @@ Core frontend and backend workflows have been tested locally. Further automated 
 
 ---
 
-<p align="center">
-  **🏥 MedCore HMS**
-  
-  *Empowering Healthcare Through Technology.*
-  
-  **Designed & Developed with ❤️ by Subham Behera**
-</p>
+**🏥 MedCore HMS — Empowering Healthcare Through Technology.**
+
+**Designed & Developed with ❤️ by Subham Behera**

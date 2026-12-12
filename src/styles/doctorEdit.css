@@ -1,0 +1,240 @@
+
+.doctor-edit-page {
+    min-height: 100vh;
+    padding: 28px;
+    color: #eaf3ff;
+    background:
+        radial-gradient(ellipse at 5% 5%, rgba(22, 112, 225, .2), transparent 35%),
+        radial-gradient(ellipse at 95% 30%, rgba(0, 210, 230, .12), transparent 35%),
+        linear-gradient(135deg, #071426, #0b1e38 55%, #102b4b);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.doctor-edit-page.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.doctor-edit-heading h2 {
+    color: #fff;
+    font-weight: 800;
+}
+
+.doctor-edit-heading p {
+    color: #9db5d1;
+}
+
+.doctor-edit-back {
+    padding: 10px 18px;
+    color: #d9edff;
+    border: 1px solid rgba(115,184,255,.45);
+    border-radius: 10px;
+    background: rgba(255,255,255,.05);
+    transition: .3s ease;
+}
+
+.doctor-edit-back:hover {
+    color: white;
+    background: #176bd0;
+    border-color: #49c9ff;
+    box-shadow: 0 0 18px rgba(36,143,255,.35);
+}
+
+.doctor-edit-card {
+    overflow: hidden;
+    border: 1px solid rgba(116,174,230,.2);
+    border-radius: 18px;
+    background: linear-gradient(145deg, rgba(21,48,79,.95), rgba(12,32,57,.97));
+    box-shadow: 0 12px 32px rgba(0,0,0,.2);
+    animation: doctorEditCardEnter .65s ease both;
+    transition: border-color .3s ease, box-shadow .3s ease;
+}
+
+.doctor-edit-card:hover {
+    border-color: rgba(0,205,255,.4);
+    box-shadow: 0 15px 35px rgba(0,155,255,.1);
+}
+
+.doctor-edit-card-header {
+    padding: 18px 23px;
+    color: #fff;
+    border-bottom: 1px solid rgba(132,187,240,.15);
+    background: linear-gradient(100deg, rgba(26,105,190,.6), rgba(0,177,206,.13));
+}
+
+.doctor-edit-card-header h5 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 750;
+}
+
+.doctor-edit-card-body {
+    padding: 25px;
+}
+
+.doctor-edit-page .form-label {
+    margin-bottom: 8px;
+    color: #b8d2ed;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.doctor-edit-page .form-control,
+.doctor-edit-page .form-select {
+    min-height: 46px;
+    color: #f1f7ff;
+    border: 1px solid rgba(124,177,226,.28);
+    border-radius: 10px;
+    background-color: rgba(255,255,255,.055);
+    transition: border-color .25s ease, box-shadow .25s ease, background .25s ease;
+}
+
+.doctor-edit-page .form-control:focus,
+.doctor-edit-page .form-select:focus {
+    color: #fff;
+    border-color: #27c6ff;
+    background-color: rgba(21,83,132,.28);
+    box-shadow: 0 0 0 3px rgba(39,198,255,.13), 0 0 18px rgba(0,170,255,.12);
+}
+
+.doctor-edit-page .form-control::placeholder {
+    color: #7894b2;
+}
+
+.doctor-edit-page .form-select option {
+    color: #10243b;
+    background: #fff;
+}
+
+.doctor-edit-page .form-control:disabled {
+    opacity: .65;
+}
+
+.doctor-edit-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 25px;
+}
+
+.doctor-edit-submit {
+    min-width: 165px;
+    padding: 12px 22px;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 750;
+    background: linear-gradient(120deg, #1686ff, #00b9d4);
+    box-shadow: 0 7px 20px rgba(0,155,255,.22);
+    transition: .3s ease;
+}
+
+.doctor-edit-submit:hover:not(:disabled) {
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,190,255,.35);
+}
+
+.doctor-edit-submit:disabled {
+    opacity: .65;
+    cursor: not-allowed;
+}
+
+.doctor-edit-cancel {
+    padding: 12px 22px;
+    color: #dcecff;
+    border: 1px solid rgba(133,180,225,.35);
+    border-radius: 10px;
+    background: rgba(255,255,255,.06);
+    transition: .3s ease;
+}
+
+.doctor-edit-cancel:hover {
+    color: white;
+    background: rgba(255,255,255,.14);
+}
+
+.doctor-edit-alert {
+    padding: 14px 18px;
+    border-radius: 12px;
+    animation: doctorEditCardEnter .35s ease both;
+}
+
+.doctor-edit-alert.error {
+    color: #ffd4d4;
+    border: 1px solid rgba(255,100,120,.35);
+    background: rgba(160,35,50,.17);
+}
+
+.doctor-edit-alert.success {
+    color: #a7ffd0;
+    border: 1px solid rgba(69,232,158,.35);
+    background: rgba(27,190,116,.13);
+}
+
+.doctor-edit-loading {
+    min-height: 65vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #c4ddfa;
+    background: #091a30;
+}
+
+.doctor-edit-spinner {
+    width: 48px;
+    height: 48px;
+    border: 4px solid rgba(75,172,255,.2);
+    border-top-color: #21c6ff;
+    border-radius: 50%;
+    animation: doctorEditSpin .8s linear infinite;
+}
+
+@keyframes doctorEditSpin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes doctorEditCardEnter {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .doctor-edit-page {
+        padding: 15px;
+    }
+
+    .doctor-edit-card-body {
+        padding: 17px;
+    }
+
+    .doctor-edit-submit,
+    .doctor-edit-cancel {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .doctor-edit-page,
+    .doctor-edit-card,
+    .doctor-edit-spinner,
+    .doctor-edit-alert {
+        animation: none;
+        transition: none;
+    }
+
+    .doctor-edit-page {
+        opacity: 1;
+        transform: none;
+    }
+}
